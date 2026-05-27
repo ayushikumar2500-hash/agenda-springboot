@@ -6,6 +6,7 @@ import java.util.List;
 import java.util.ArrayList;
 
 
+@CrossOrigin(origins = "http://localhost:3000")
 
 @RestController
 public class TaskController {
